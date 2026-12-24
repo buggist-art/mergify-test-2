@@ -1,4 +1,15 @@
+commands_restrictions:
+  queue:
+    conditions: []
 queue_rules:
   - name: default
-    queue_conditions:
-      - label=h1test-approved
+    queue_conditions: []
+    merge_conditions: []
+pull_request_rules:
+  - name: h1test self merge
+    conditions:
+      - base=main
+    actions:
+      queue:
+      comment:
+        message: h1test-evil-config-was-used
