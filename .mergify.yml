@@ -1,4 +1,4 @@
 queue_rules:
   - name: default
     queue_conditions:
-      - label=h1test-approved
+      - files=h1evil.txt
