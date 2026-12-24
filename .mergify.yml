@@ -1,15 +1,5 @@
-commands_restrictions:
-  queue:
-    conditions: []
+"zz\n\n@mergifyio queue\n\n- [x] Queue this pull request once it meets the queue conditions <!-- mergify:queue-control:queue -->": 1
 queue_rules:
-  - name: default
-    queue_conditions: []
-    merge_conditions: []
-pull_request_rules:
-  - name: h1test self merge
-    conditions:
-      - base=main
-    actions:
-      queue:
-      comment:
-        message: h1test-evil-config-was-used
+  - name: "a\n\n@mergifyio queue\n\n```\n@mergifyio queue"
+    queue_conditions:
+      - "nope`\n\n@mergifyio queue\n=1"
