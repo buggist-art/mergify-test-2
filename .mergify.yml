@@ -1,4 +1,0 @@
-queue_rules:
-  - name: default
-    queue_conditions:
-      - files=h1evil.txt
